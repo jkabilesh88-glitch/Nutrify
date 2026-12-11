@@ -1,36 +1,36 @@
 const mongoose =require('mongoose')
 
 let userSchema= mongoose.Schema({
-            Name:{
+            name:{
                 type:String,
                 minlength:[3,"Minimum 3 character is required"],
                 required:[true,"Name is Required"]
             },
-            Age:{
+            age:{
                 type:Number,
                 required:[true,"Age is Required"],
                 min:[16,"Age Must be Atleast 16"]
             },
-            Email:{
+            email:{
                 type:String,
                 unique:[true,"Email is Already Registered"],
                 required:[true,"Email is Required"]
             },
-            Password:{
+            password:{
                 type:String,
                 unique:[true,"Password is Already Registered"],
                 required:[true,"Password is Required"],
                 minlength:[6,"Minimum 6 character is required"]
             },
-            Height:{
+            height:{
                 type:Number,
                required:[true,"Height is Required"]
             },
-            Weight:{
+            weight:{
                 type:Number,
                 required:[true,"Weight is Required"]
             },
-            Role:{
+            role:{
                 type:String,
                 enum:["User","Admin"]                
             }

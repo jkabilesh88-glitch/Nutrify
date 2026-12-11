@@ -3,12 +3,12 @@ const mongoose=require('mongoose')
 //FOREIGN KEY CONCEPT
 
 let trackSchema=mongoose.Schema({
-    userID:{
+    userId:{
         type:mongoose.Schema.Types.ObjectId,    //select object id
         ref:"users",                           // which collection's object Id? ---->specified using ref
         required:[true]
     },
-    foodID:{
+    foodId:{
             type:mongoose.Schema.Types.ObjectId,
             ref:"foods",
             required:[true]
